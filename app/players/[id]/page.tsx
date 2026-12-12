@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { HighlightCard } from "@/components/HighlightCard";
+import { SchoolBadge } from "@/components/SchoolBadge";
 import { getAppearances, getPlayer, getPlayers, getSchoolMap, getSite, rankingName } from "@/lib/data";
 import { describeHighlight } from "@/lib/video";
 
@@ -58,10 +59,7 @@ export default async function PlayerPage({ params }: Props) {
   };
 
   return (
-    <div
-      className="wrap page"
-      style={{ "--school": school?.color ?? "var(--hairline)" } as React.CSSProperties}
-    >
+    <div className="wrap page">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
@@ -71,7 +69,7 @@ export default async function PlayerPage({ params }: Props) {
       </nav>
 
       <header className="profile">
-        <span className="profile__bar" aria-hidden="true" />
+        <SchoolBadge school={school} size={88} />
         <div>
           <h1>{p.name}</h1>
           {school ? <p className="profile__school">{school.name}</p> : null}

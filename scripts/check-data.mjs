@@ -27,6 +27,7 @@ for (const s of schools) {
   if (schoolIds.has(s.id)) err(`schools.json: duplicate school id "${s.id}"`);
   schoolIds.add(s.id);
   if (!/^#[0-9a-f]{6}$/i.test(s.color ?? "")) err(`schools.json: "${s.id}" needs a color like #B7242C`);
+  if (s.logo && !fs.existsSync(path.join(process.cwd(), "public", s.logo))) err(`schools.json: "${s.id}" logo file not found at public${s.logo}`);
 }
 
 const isUrl = (v) => {

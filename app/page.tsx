@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { RankRow } from "@/components/RankRow";
+import { SchoolBadge } from "@/components/SchoolBadge";
 import { formatDate, getRankings, getSite, getSports, rankingName } from "@/lib/data";
 
 export default function Home() {
@@ -68,6 +69,7 @@ export default function Home() {
                       {r.entries.slice(0, 3).map((e) => (
                         <li key={e.player.id}>
                           <span className="card__rank">{e.rank}</span>
+                          <SchoolBadge school={e.school} size={32} />
                           <span className="card__who">
                             <span>{e.player.name}</span>
                             <span className="muted">{e.school?.name ?? e.player.position}</span>

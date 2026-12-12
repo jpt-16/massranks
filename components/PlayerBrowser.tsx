@@ -2,14 +2,15 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import type { School } from "@/lib/types";
+import { SchoolBadge } from "./SchoolBadge";
 
 export type BrowserPlayer = {
   id: string;
   name: string;
   position: string;
   classYear?: number;
-  school?: string;
-  color?: string;
+  school?: School;
   hasFilm: boolean;
   ranks: { label: string; rank: number }[];
 };
@@ -30,7 +31,7 @@ export function PlayerBrowser({ players }: { players: BrowserPlayer[] }) {
     const needle = q.trim().toLowerCase();
     return players.filter(
       (p) =>
-        (!needle || `${p.name} ${p.school ?? ""}`.toLowerCase().includes(needle)) &&
+        (!needle || `${p.name} ${p.school?.name ?? ""}`.toLowerCase().includes(needle)) &&
         (!pos || p.position === pos) &&
         (!cls || String(p.classYear) === cls) &&
         (!film || p.hasFilm),
@@ -83,16 +84,12 @@ export function PlayerBrowser({ players }: { players: BrowserPlayer[] }) {
       {results.length ? (
         <ul className="directory">
           {results.map((p) => (
-            <li
-              key={p.id}
-              className="dir"
-              style={{ "--school": p.color ?? "var(--hairline)" } as React.CSSProperties}
-            >
-              <span className="row__bar" aria-hidden="true" />
+            <li key={p.id} className="dir">
+              <SchoolBadge school={p.school} size={44} />
               <div className="dir__who">
                 <Link href={`/players/${p.id}`} className="row__name">{p.name}</Link>
                 <span className="meta">
-                  {[p.school, p.position, p.classYear].filter(Boolean).map((b) => (
+                  {[p.school?.name, p.position, p.classYear].filter(Boolean).map((b) => (
                     <span key={String(b)}>{b}</span>
                   ))}
                 </span>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { RankedPlayer } from "@/lib/types";
+import { SchoolBadge } from "./SchoolBadge";
 
 function Movement({ m }: { m: RankedPlayer["movement"] }) {
   if (m === null || m === 0) return <span className="move" aria-hidden="true" />;
@@ -48,7 +49,7 @@ export function RankRow({
       style={{ "--school": school?.color ?? "var(--hairline)" } as React.CSSProperties}
     >
       <span className="row__num" aria-label={`Rank ${rank}`}>{rank}</span>
-      <span className="row__bar" aria-hidden="true" />
+      <SchoolBadge school={school} size={size === "sm" ? 40 : 48} />
       <div className="row__who">
         <Link href={`/players/${player.id}`} className="row__name">
           {player.name}

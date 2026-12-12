@@ -16,6 +16,13 @@ In `data/players.json`, fill the player's `highlights`:
 ```
 YouTube plays inline (click-to-load, privacy mode). Hudl, Instagram, TikTok and X open in a new tab. A play button appears next to the player on every list.
 
+## School logos
+Every school shows a round badge. Until a logo is added it's a monogram in the school's color (set with `abbr`). To use a real logo:
+1. Save the file (PNG, SVG or WebP, square-ish, 256px+ is plenty) to `public/logos/`, e.g. `public/logos/tabor.png`.
+2. In `data/schools.json`, add `"logo": "/logos/tabor.png"` to that school.
+
+Logos sit on a white circle so dark and light logos both read on the black site. `npm run check` fails if a logo path points to a missing file.
+
 ## New list / school / sport
 - New list: add `data/rankings/<id>.json` (copy an existing one; `id` must match the file name).
 - New school: add to `data/schools.json` with a hex `color`.

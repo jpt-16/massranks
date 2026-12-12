@@ -1,5 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/newsreader";
+import "@fontsource-variable/newsreader"; // logo mark only
+import "@fontsource/barlow-condensed/600.css";
+import "@fontsource/barlow-condensed/700.css";
+import "@fontsource/barlow-condensed/800.css";
+import "@fontsource/barlow-condensed/800-italic.css";
 import "@fontsource-variable/instrument-sans";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";

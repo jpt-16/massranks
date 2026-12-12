@@ -7,7 +7,15 @@ export type Site = {
 
 export type Sport = { id: string; name: string };
 
-export type School = { id: string; name: string; color: string };
+export type School = {
+  id: string;
+  name: string;
+  color: string;
+  /** 2-4 letters shown in the monogram badge when there is no logo file. */
+  abbr?: string;
+  /** Path under /public, e.g. "/logos/tabor.png". Overrides the monogram. */
+  logo?: string;
+};
 
 export type Highlight = { url: string; title?: string };
 
