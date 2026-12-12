@@ -45,5 +45,8 @@
   {"id": "matt-eliason", "name": "Matt Eliason", "position": "OL", "school": "milton-academy", "classYear": 2027, "highlights": [{"url": "https://www.hudl.com/video/3/23150560/694c65a5e371a29ddc9e98a0", "title": "Full season highlights (junior year)"}], "links": {"hudl": "https://www.hudl.com/profile/23150560", "x": "https://x.com/MattEliason11"}},
   {"id": "grady-holmes", "name": "Grady Holmes", "position": "OL", "school": "tabor", "classYear": 2027, "highlights": [{"url": "https://www.hudl.com/video/3/17477788/6ad78e8036635b12c2e1aa81", "title": "Senior Year Film"}], "links": {"x": "https://x.com/GradyHolmes77", "hudl": "https://www.hudl.com/profile/17477788"}},
   {"id": "tommy-mahoney", "name": "Tommy Mahoney", "position": "OL", "school": "dexter-southfield", "classYear": 2028, "highlights": [{"url": "https://www.hudl.com/video/3/20990427/6acd2685d62d726175140c54", "title": "Tommy Mahoney Junior Highlights"}, {"url": "https://www.hudl.com/v/2TEaD0", "title": "Sophomore varsity highlights"}], "links": {"hudl": "https://www.hudl.com/profile/20990427", "x": "https://x.com/tommymahoney99"}},
-  {"id": "michael-gordon-ol", "name": "Michael Gordon", "position": "OL", "highlights": []}
+  {"id": "michael-gordon-ol", "name": "Michael Gordon", "position": "OL", "highlights": []},
+  {"id": "marcio-semedeo", "name": "Marcio Semedeo", "position": "QB", "school": "brockton", "highlights": []},
+  {"id": "christian-mcintyre", "name": "Christian McIntyre", "position": "WR", "school": "avon-old-farms", "highlights": []},
+  {"id": "dominic-maser", "name": "Dominic Maser", "position": "OL", "highlights": []}
 ]

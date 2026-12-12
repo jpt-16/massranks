@@ -20,5 +20,6 @@
   {"id": "williston", "name": "Williston Northampton", "color": "#3F6BB8", "abbr": "WN", "logo": "/logos/williston.png"},
   {"id": "pingree", "name": "Pingree", "color": "#1F6B3A", "abbr": "PIN", "logo": "/logos/pingree.png"},
   {"id": "st-thomas-more", "name": "St. Thomas More", "color": "#14284B", "abbr": "STM", "logo": "/logos/st-thomas-more.png"},
-  {"id": "avon-old-farms", "name": "Avon Old Farms", "color": "#8B2333", "abbr": "AOF", "logo": "/logos/avon-old-farms.png"}
+  {"id": "avon-old-farms", "name": "Avon Old Farms", "color": "#8B2333", "abbr": "AOF", "logo": "/logos/avon-old-farms.png"},
+  {"id": "brockton", "name": "Brockton", "color": "#B91C2B", "abbr": "BRK"}
 ]
