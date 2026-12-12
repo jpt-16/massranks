@@ -136,6 +136,17 @@ h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); line-height: 1.05; letter-spacing
 .card__who > span:first-child { font: 700 1.25rem/1.1 var(--display); letter-spacing: 0.015em; text-transform: uppercase; }
 .card__who .muted { font-size: 0.875rem; }
 
+/* ---------- By class ---------- */
+.section--classes { padding-top: 0; }
+.classes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); margin-top: 1.25rem; }
+.class { display: grid; gap: 0.5rem; align-content: start; padding: 1.25rem; border: 1px solid var(--hairline); border-radius: 6px; background: var(--card); }
+.class h3 { font-size: 1.875rem; line-height: 1; letter-spacing: 0.01em; }
+.class--soon { background: none; border-style: dashed; border-color: var(--edge); }
+.class--soon h3 { color: var(--graphite); }
+.class__soon { color: var(--graphite); font-size: 0.9375rem; }
+.class__lists { display: grid; gap: 0.25rem; }
+.class__lists a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 4px; }
+
 /* ---------- Ranking rows ---------- */
 .rows { background: var(--card); border: 1px solid var(--hairline); border-radius: 6px; padding-inline: 0.5rem; }
 .board .rows { border: 0; padding: 0; background: none; }

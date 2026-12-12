@@ -3,6 +3,8 @@ export type Site = {
   tagline: string;
   url: string;
   instagram: string;
+  /** Graduating classes shown in the "By class" section on the home page. */
+  classes: number[];
 };
 
 export type Sport = { id: string; name: string };

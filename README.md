@@ -23,6 +23,9 @@ Every school shows a round badge. Until a logo is added it's a monogram in the s
 
 Logos sit on a white circle so dark and light logos both read on the black site. `npm run check` fails if a logo path points to a missing file.
 
+## Class rankings (2028, 2029, 2030...)
+The home page has a "By class" section driven by `classes` in `data/site.json`. A class shows "Rankings coming soon" until a list exists for it. To publish one, create a ranking file with `"classYear": 2028` (e.g. `data/rankings/qb-2028.json`) and it replaces the placeholder automatically.
+
 ## New list / school / sport
 - New list: add `data/rankings/<id>.json` (copy an existing one; `id` must match the file name).
 - New school: add to `data/schools.json` with a hex `color`.

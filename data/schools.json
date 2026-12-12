@@ -18,5 +18,7 @@
   {"id": "king-philip", "name": "King Philip Regional", "color": "#B23545", "abbr": "KP", "logo": "/logos/king-philip.png"},
   {"id": "cathedral", "name": "Cathedral High School", "color": "#1D6A60", "abbr": "CHS"},
   {"id": "williston", "name": "Williston Northampton", "color": "#3F6BB8", "abbr": "WN", "logo": "/logos/williston.png"},
-  {"id": "pingree", "name": "Pingree", "color": "#1F6B3A", "abbr": "PIN", "logo": "/logos/pingree.png"}
+  {"id": "pingree", "name": "Pingree", "color": "#1F6B3A", "abbr": "PIN", "logo": "/logos/pingree.png"},
+  {"id": "st-thomas-more", "name": "St. Thomas More", "color": "#2A5BB5", "abbr": "STM"},
+  {"id": "avon-old-farms", "name": "Avon Old Farms", "color": "#B23A48", "abbr": "AOF"}
 ]

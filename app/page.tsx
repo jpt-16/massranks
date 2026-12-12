@@ -84,6 +84,36 @@ export default function Home() {
           );
         })}
       </section>
+
+      {site.classes?.length ? (
+        <section className="wrap section section--classes" aria-labelledby="by-class">
+          <div className="section__head">
+            <h2 id="by-class">By class</h2>
+            <p className="muted">Younger classes are being added.</p>
+          </div>
+          <ul className="classes">
+            {site.classes.map((year) => {
+              const lists = rankings.filter((r) => r.classYear === year);
+              return (
+                <li key={year} className={`class ${lists.length ? "" : "class--soon"}`}>
+                  <h3>Class of {year}</h3>
+                  {lists.length ? (
+                    <ul className="class__lists">
+                      {lists.map((r) => (
+                        <li key={r.id}>
+                          <Link href={`/rankings/${r.id}`}>{rankingName(r)}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="class__soon">Rankings coming soon</p>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ) : null}
     </>
   );
 }
