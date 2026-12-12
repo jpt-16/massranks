@@ -6,7 +6,7 @@
   {"id": "xaverian", "name": "Xaverian Brothers", "color": "#3F6FD6", "abbr": "XBHS", "logo": "/logos/xaverian.png"},
   {"id": "milton-high", "name": "Milton High School", "color": "#A5282C", "abbr": "MHS", "logo": "/logos/milton-high.png"},
   {"id": "thayer", "name": "Thayer Academy", "color": "#6B7F96", "abbr": "TA", "logo": "/logos/thayer.png"},
-  {"id": "springfield-central", "name": "Springfield Central", "color": "#C79A12", "abbr": "SC"},
+  {"id": "springfield-central", "name": "Springfield Central", "color": "#C79A12", "abbr": "SC", "logo": "/logos/springfield-central.png"},
   {"id": "st-johns-prep", "name": "St. John's Prep", "color": "#1B6B4A", "abbr": "SJP", "logo": "/logos/st-johns-prep.png"},
   {"id": "archbishop-williams", "name": "Archbishop Williams", "color": "#3F5CC0", "abbr": "AW", "logo": "/logos/archbishop-williams.png"},
   {"id": "lawrence-academy", "name": "Lawrence Academy", "color": "#3A55A8", "abbr": "LA", "logo": "/logos/lawrence-academy.png"},
