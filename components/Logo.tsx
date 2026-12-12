@@ -9,7 +9,7 @@ export function Logo({ size = 40 }: { size?: number }) {
       aria-label="R/R"
       className="logo"
     >
-      <circle cx="50" cy="50" r="50" fill="#000" />
+      <circle cx="50" cy="50" r="48.5" fill="#000" stroke="#fff" strokeWidth="3" />
       <g
         fill="#fff"
         fontFamily="'Newsreader Variable', Georgia, 'Times New Roman', serif"

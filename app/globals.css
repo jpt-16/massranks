@@ -1,14 +1,19 @@
 :root {
-  --ink: #000;
-  --paper: #edeff1;
-  --card: #fff;
-  --graphite: #3a3f45;
-  --hairline: #cdd1d6;
+  --ink: #fff;
+  --on-ink: #000;
+  --paper: #000;
+  --card: #0e0e0f;
+  --graphite: #a9aeb4;
+  --dim: #6f757c;
+  --edge: #8b9198;
+  --hairline: #2b2e32;
+  --hover: rgb(255 255 255 / 0.09);
+  --hover-row: #161718;
   --serif: "Newsreader Variable", Georgia, "Times New Roman", serif;
   --sans: "Instrument Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --gutter: clamp(1rem, 4vw, 2rem);
   --measure: 70rem;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -38,7 +43,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .skip {
   position: absolute; left: 1rem; top: -4rem; z-index: 100;
-  background: var(--ink); color: #fff; padding: 0.75rem 1rem; border-radius: 4px;
+  background: var(--ink); color: var(--on-ink); padding: 0.75rem 1rem; border-radius: 4px;
 }
 .skip:focus { top: 1rem; }
 
@@ -53,7 +58,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 /* ---------- Header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 20;
-  background: rgb(237 239 241 / 0.82);
+  background: rgb(0 0 0 / 0.78);
   -webkit-backdrop-filter: blur(16px) saturate(160%);
   backdrop-filter: blur(16px) saturate(160%);
   border-bottom: 1px solid var(--hairline);
@@ -68,20 +73,20 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.875rem;
   border-radius: 999px; text-decoration: none; font-weight: 500;
 }
-.nav a:hover { background: rgb(0 0 0 / 0.07); }
+.nav a:hover { background: var(--hover); }
 @media (max-width: 30rem) { .brand__name { display: none; } }
 
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
   padding: 0 1.5rem; border-radius: 999px; border: 1.5px solid var(--ink);
-  background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; cursor: pointer;
+  background: var(--ink); color: var(--on-ink); font-weight: 600; text-decoration: none; cursor: pointer;
   transition: transform 100ms ease-out, background-color 150ms;
 }
-.btn:hover { background: #222; }
+.btn:hover { background: #d9dcdf; }
 .btn:active { transform: scale(0.97); }
 .btn--ghost { background: transparent; color: var(--ink); }
-.btn--ghost:hover { background: rgb(0 0 0 / 0.07); }
+.btn--ghost:hover { background: var(--hover); }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -140,7 +145,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
   transition: background-color 120ms;
 }
 .row:last-child { border-bottom: 0; }
-.row:hover { background: #f6f7f8; }
+.row:hover { background: var(--hover-row); }
 .row__num {
   font: 700 clamp(2.25rem, 6vw, 3.5rem)/1 var(--serif); letter-spacing: -0.03em;
   text-align: right; font-variant-numeric: lining-nums tabular-nums;
@@ -155,7 +160,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 .row__note { font-size: 0.9375rem; color: var(--graphite); max-width: 42rem; margin-top: 0.25rem; }
 
 .meta { display: flex; flex-wrap: wrap; font-size: 0.875rem; color: var(--graphite); line-height: 1.4; }
-.meta span + span::before { content: "/"; margin-inline: 0.5em; color: #8a9097; }
+.meta span + span::before { content: "/"; margin-inline: 0.5em; color: var(--dim); }
 
 .move { min-width: 2.75rem; display: inline-flex; gap: 0.2rem; align-items: center; justify-content: flex-end; font-size: 0.8125rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .move--up { color: var(--ink); }
@@ -169,11 +174,11 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 /* play circle: the R/R disc, reused as the highlights marker */
 .play {
   position: relative; z-index: 1; display: inline-grid; place-items: center;
-  width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff;
+  width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--on-ink);
   transition: transform 100ms ease-out, background-color 150ms;
 }
 .play svg { width: 22px; height: 22px; }
-.play:hover { background: #2a2d31; }
+.play:hover { background: #d9dcdf; }
 .play:active { transform: scale(0.93); }
 .play--empty { background: none; pointer-events: none; }
 .play--lg { width: 64px; height: 64px; }
@@ -206,10 +211,10 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 .appearances a:hover { border-color: var(--ink); }
 .appearances a > span:last-child { display: grid; line-height: 1.3; }
 .appearances__rank { font: 700 2.25rem/1 var(--serif); min-width: 1.5ch; text-align: right; font-variant-numeric: lining-nums; }
-.empty { background: var(--card); border: 1px dashed #9aa1a8; border-radius: 6px; padding: 1.5rem; color: var(--graphite); }
+.empty { background: var(--card); border: 1px dashed var(--edge); border-radius: 6px; padding: 1.5rem; color: var(--graphite); }
 .links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.25rem; border: 1.5px solid var(--ink); border-radius: 999px; font-weight: 600; text-decoration: none; }
-.links a:hover { background: rgb(0 0 0 / 0.07); }
+.links a:hover { background: var(--hover); }
 
 /* ---------- Highlight film ---------- */
 .films { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
@@ -218,7 +223,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 .film__frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 .film__poster { all: unset; box-sizing: border-box; position: relative; display: block; width: 100%; height: 100%; cursor: pointer; }
 .film__poster img { width: 100%; height: 100%; object-fit: cover; }
-.film__poster .play { position: absolute; inset: 0; margin: auto; box-shadow: 0 0 0 3px #fff; }
+.film__poster .play { position: absolute; inset: 0; margin: auto; box-shadow: 0 0 0 3px #000; }
 .film__poster:focus-visible { outline: 3px solid #fff; outline-offset: -6px; box-shadow: inset 0 0 0 6px #000; }
 .film figcaption { display: grid; gap: 0.25rem; padding: 0.875rem 1rem 1rem; font-weight: 600; }
 .film figcaption a { font-weight: 400; font-size: 0.9375rem; color: var(--graphite); text-underline-offset: 3px; }
@@ -232,11 +237,11 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
 .field { display: grid; gap: 0.25rem; font-size: 0.875rem; font-weight: 500; }
 .field--grow { flex: 1 1 16rem; }
 .field input, .field select {
-  min-height: 48px; padding: 0 0.875rem; background: var(--card); border: 1.5px solid #9aa1a8; border-radius: 8px; font-weight: 400; font-size: 1rem;
+  min-height: 48px; padding: 0 0.875rem; background: var(--card); border: 1.5px solid var(--edge); border-radius: 8px; font-weight: 400; font-size: 1rem;
 }
 .field input:focus-visible, .field select:focus-visible { outline: 3px solid var(--ink); outline-offset: 1px; border-color: var(--ink); }
 .check { display: inline-flex; align-items: center; gap: 0.625rem; min-height: 48px; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
-.check input { width: 22px; height: 22px; accent-color: #000; }
+.check input { width: 22px; height: 22px; accent-color: #fff; }
 .count { margin: 1.25rem 0 0.75rem; }
 .directory { background: var(--card); border: 1px solid var(--hairline); border-radius: 6px; padding-inline: 0.5rem; }
 .dir {
@@ -244,7 +249,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
   padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--hairline); transition: background-color 120ms;
 }
 .dir:last-child { border-bottom: 0; }
-.dir:hover { background: #f6f7f8; }
+.dir:hover { background: var(--hover-row); }
 .dir .row__bar { min-height: 2.25rem; }
 .dir__who { display: grid; gap: 0.125rem; min-width: 0; }
 .dir__ranks { display: grid; justify-items: end; font-size: 0.8125rem; color: var(--graphite); text-align: right; }
@@ -271,7 +276,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; letter-spacing: -0.
   * { transition-duration: 0.01ms !important; }
 }
 @media (prefers-contrast: more) {
-  :root { --hairline: #6b7178; --graphite: #1a1d20; }
+  :root { --hairline: #8b9198; --graphite: #d3d6da; }
 }
 @media (prefers-reduced-transparency: reduce) {
   .site-header { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
