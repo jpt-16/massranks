@@ -1,10 +1,9 @@
 {
-  "id": "qb-1",
-  "title": "Top 10 QBs",
-  "label": "List 1",
+  "id": "db",
+  "title": "Top 10 DBs",
   "sport": "football",
   "region": "Massachusetts",
-  "position": "QB",
+  "position": "DB",
   "updated": "2026-12-12",
   "entries": [
     {"player": "brady-scott"},
