@@ -1,4 +1,4 @@
-# R/R Rankings
+# Mass Ranks
 
 Static Next.js site for high school sports rankings with linked highlight film. All content is plain JSON in `/data`, so updating rankings 2-3x a week means editing a file and pushing; Vercel redeploys automatically.
 
