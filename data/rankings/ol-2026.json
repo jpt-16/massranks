@@ -1,10 +1,10 @@
 {
   "id": "ol-2026",
   "title": "Top Offensive Linemen",
+  "label": "2026",
   "sport": "football",
   "region": "New England",
   "position": "OL",
-  "classYear": 2026,
   "updated": "2026-12-12",
   "entries": [
     {"player": "oscar-webersink"},
