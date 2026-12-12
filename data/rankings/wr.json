@@ -1,0 +1,19 @@
+{
+  "id": "wr",
+  "title": "Top 10 WRs",
+  "sport": "football",
+  "region": "Massachusetts",
+  "position": "WR",
+  "updated": "2026-12-12",
+  "entries": [
+    {"player": "riley-selvais"},
+    {"player": "kaiden-drinkwater"},
+    {"player": "isaiah-green"},
+    {"player": "deacon-evriviades"},
+    {"player": "xander-odenyo"},
+    {"player": "benny-allen"},
+    {"player": "eric-jefferys"},
+    {"player": "michael-gordon"},
+    {"player": "colton-downey"}
+  ]
+}

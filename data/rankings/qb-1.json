@@ -1,0 +1,21 @@
+{
+  "id": "qb-1",
+  "title": "Top 10 QBs",
+  "label": "List 1",
+  "sport": "football",
+  "region": "Massachusetts",
+  "position": "QB",
+  "updated": "2026-12-12",
+  "entries": [
+    {"player": "brady-scott"},
+    {"player": "jackson-tucker"},
+    {"player": "zahir-mitchell"},
+    {"player": "charles-simms"},
+    {"player": "jackson-holmes"},
+    {"player": "daniel-hanafin"},
+    {"player": "jaiden-johnson"},
+    {"player": "xavier-thomas"},
+    {"player": "jordan-barros"},
+    {"player": "taj-chung"}
+  ]
+}

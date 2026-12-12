@@ -1,0 +1,20 @@
+{
+  "id": "qb-2",
+  "title": "Top 10 QBs",
+  "label": "List 2",
+  "sport": "football",
+  "region": "Massachusetts",
+  "position": "QB",
+  "updated": "2026-12-12",
+  "entries": [
+    {"player": "will-wood"},
+    {"player": "peter-bourque"},
+    {"player": "chris-vargas"},
+    {"player": "hudson-garrity"},
+    {"player": "rory-funke"},
+    {"player": "jareth-staine"},
+    {"player": "jayden-campbell"},
+    {"player": "kingston-rustman"},
+    {"player": "matt-caissie"}
+  ]
+}

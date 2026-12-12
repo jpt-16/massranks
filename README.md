@@ -1,0 +1,31 @@
+# R/R Rankings
+
+Static Next.js site for high school sports rankings with linked highlight film. All content is plain JSON in `/data`, so updating rankings 2-3x a week means editing a file and pushing; Vercel redeploys automatically.
+
+## Updating a ranking
+Open `data/rankings/<list>.json` and reorder `entries` (first = #1). Set `updated` to today (`YYYY-MM-DD`).
+- New player? Add them to `data/players.json` first (use a lowercase-dashed `id`, and a `school` id from `data/schools.json`).
+- Show movement arrows: paste the old order into `"previous": ["player-id", ...]`.
+- Add a blurb under a name: `{ "player": "brady-scott", "note": "Threw for 3,000 yards." }`.
+
+## Linking highlights
+In `data/players.json`, fill the player's `highlights`:
+```json
+"highlights": [{ "url": "https://www.youtube.com/watch?v=VIDEOID", "title": "Junior season" }],
+"links": { "instagram": "https://instagram.com/handle", "hudl": "https://hudl.com/..." }
+```
+YouTube plays inline (click-to-load, privacy mode). Hudl, Instagram, TikTok and X open in a new tab. A play button appears next to the player on every list.
+
+## New list / school / sport
+- New list: add `data/rankings/<id>.json` (copy an existing one; `id` must match the file name).
+- New school: add to `data/schools.json` with a hex `color`.
+- New sport: add to `data/sports.json`, then use its id as `"sport"` in a ranking. Sport headings appear on the home page automatically once there is more than one.
+
+`npm run check` validates every file (also runs before each build, so a typo fails the deploy instead of breaking the site).
+
+## Develop
+```
+npm install
+npm run dev
+```
+Set the real domain in `data/site.json` (`url`) for correct share cards and sitemap.

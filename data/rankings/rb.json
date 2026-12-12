@@ -1,0 +1,20 @@
+{
+  "id": "rb",
+  "title": "Top 10 RBs",
+  "sport": "football",
+  "region": "Massachusetts",
+  "position": "RB",
+  "updated": "2026-12-12",
+  "entries": [
+    {"player": "isaiah-rogers"},
+    {"player": "camden-lachapelle"},
+    {"player": "gustavo-varela"},
+    {"player": "brady-mccormack"},
+    {"player": "steven-joseph-jr"},
+    {"player": "jordan-toribio"},
+    {"player": "christian-simmons"},
+    {"player": "gianni-deprimeo"},
+    {"player": "keigan-canto-osorio"},
+    {"player": "dj-desir"}
+  ]
+}

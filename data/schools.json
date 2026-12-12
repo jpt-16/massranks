@@ -1,0 +1,22 @@
+[
+  {"id": "tabor", "name": "Tabor Academy", "color": "#B7242C"},
+  {"id": "catholic-memorial", "name": "Catholic Memorial", "color": "#7A1F2E"},
+  {"id": "milton-academy", "name": "Milton Academy", "color": "#7A1C3A"},
+  {"id": "dexter-southfield", "name": "Dexter Southfield", "color": "#A11D33"},
+  {"id": "xaverian", "name": "Xaverian Brothers", "color": "#1F3F94"},
+  {"id": "milton-high", "name": "Milton High School", "color": "#A5282C"},
+  {"id": "thayer", "name": "Thayer Academy", "color": "#3B4A5C"},
+  {"id": "springfield-central", "name": "Springfield Central", "color": "#C79A12"},
+  {"id": "st-johns-prep", "name": "St. John's Prep", "color": "#1B6B4A"},
+  {"id": "archbishop-williams", "name": "Archbishop Williams", "color": "#1C2F6B"},
+  {"id": "lawrence-academy", "name": "Lawrence Academy", "color": "#1C2C5B"},
+  {"id": "natick", "name": "Natick", "color": "#B01E2E"},
+  {"id": "uxbridge", "name": "Uxbridge", "color": "#444B52"},
+  {"id": "greater-lawrence-tech", "name": "Greater Lawrence Tech", "color": "#1B6B4A"},
+  {"id": "medfield", "name": "Medfield", "color": "#0F3A66"},
+  {"id": "winchester", "name": "Winchester", "color": "#8A3B12"},
+  {"id": "king-philip", "name": "King Philip Regional", "color": "#8F2530"},
+  {"id": "cathedral", "name": "Cathedral High School", "color": "#1D6A60"},
+  {"id": "williston", "name": "Williston Northampton", "color": "#1E3A6E"},
+  {"id": "pingree", "name": "Pingree", "color": "#1F6B3A"}
+]
