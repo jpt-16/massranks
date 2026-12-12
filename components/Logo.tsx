@@ -1,12 +1,12 @@
 /** The R/R mark: black disc, two serif R's split by a hairline slash. */
-export function Logo({ size = 40 }: { size?: number }) {
+export function Logo({ size = 40, decorative = false }: { size?: number; decorative?: boolean }) {
   return (
     <svg
       width={size}
       height={size}
       viewBox="0 0 100 100"
-      role="img"
-      aria-label="R/R"
+      {...(decorative ? { "aria-hidden": true } : { role: "img", "aria-label": "R/R" })}
+      focusable="false"
       className="logo"
     >
       <circle cx="50" cy="50" r="48.5" fill="#000" stroke="#fff" strokeWidth="3" />

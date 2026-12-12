@@ -64,16 +64,18 @@ h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); line-height: 1.05; letter-spacing
   border-bottom: 1px solid var(--hairline);
   view-transition-name: site-header;
 }
-.site-header__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
+.site-header__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; min-height: 4rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; min-height: 44px; }
 .brand__name { white-space: nowrap; font-family: var(--display); font-weight: 800; font-style: italic; text-transform: uppercase; font-size: 1.5rem; letter-spacing: 0.02em; }
 .logo { display: block; flex: none; }
-.nav { display: flex; gap: 0.25rem; }
+.nav { display: flex; flex-wrap: wrap; gap: 0.25rem; }
 .nav a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.875rem;
   border-radius: 999px; text-decoration: none; font-weight: 500;
 }
 .nav a:hover { background: var(--hover); }
+.nav a[aria-current="page"] { background: var(--ink); color: var(--on-ink); }
+.nav a[aria-current="page"]:hover { background: #d9dcdf; }
 @media (max-width: 30rem) {
   .site-header__bar { gap: 0.5rem; }
   .brand { gap: 0.5rem; }
@@ -306,3 +308,18 @@ h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); line-height: 1.05; letter-spacing
 @media (prefers-reduced-transparency: reduce) {
   .site-header { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+main:focus { outline: none; }
+::placeholder { color: var(--graphite); opacity: 1; }
+
+/* Windows High Contrast / forced colors: keep shapes and borders visible */
+@media (forced-colors: active) {
+  .play, .badge, .card, .row, .board, .class, .film, .rows, .directory, .appearances a { border: 1px solid CanvasText; }
+  .nav a[aria-current="page"] { border: 2px solid Highlight; }
+  .move--new { border-color: CanvasText; }
+}
+
+h1, h2, h3, .row__name, .meta, .card__who { overflow-wrap: break-word; }
+
+.hero > *, .hero__copy > *, .page__head > *, .profile > *, .row > *, .dir > * { min-width: 0; }
+h1 { hyphens: auto; }

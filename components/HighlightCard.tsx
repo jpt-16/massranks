@@ -41,7 +41,7 @@ export function HighlightCard({ h, name }: { h: HighlightInfo; name: string }) {
         <figcaption>
           <span>{h.title}</span>
           <a href={h.url} target="_blank" rel="noopener noreferrer">
-            Open on YouTube<span className="sr-only"> (new tab)</span>
+            Open on YouTube<span className="sr-only"> for {name} (new tab)</span>
           </a>
         </figcaption>
       </figure>
@@ -55,7 +55,7 @@ export function HighlightCard({ h, name }: { h: HighlightInfo; name: string }) {
       </span>
       <span className="film__text">
         <strong>{h.title}</strong>
-        <span>Watch on {h.platformName}<span className="sr-only"> (new tab)</span></span>
+        <span>Watch on {h.platformName}<span className="sr-only"> for {name} (new tab)</span></span>
       </span>
     </a>
   );

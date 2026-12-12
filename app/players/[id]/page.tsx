@@ -28,9 +28,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const LINK_LABELS: Record<string, string> = {
   instagram: "Instagram",
-  x: "X",
-  hudl: "Hudl",
-  youtube: "YouTube",
+  x: "X profile",
+  hudl: "Hudl profile",
+  youtube: "YouTube channel",
 };
 
 export default async function PlayerPage({ params }: Props) {
@@ -124,7 +124,7 @@ export default async function PlayerPage({ params }: Props) {
             {Object.entries(p.links).map(([k, url]) => (
               <li key={k}>
                 <a href={url} target="_blank" rel="noopener noreferrer">
-                  {LINK_LABELS[k] ?? k}<span className="sr-only"> (new tab)</span>
+                  {LINK_LABELS[k] ?? k}<span className="sr-only"> for {p.name} (new tab)</span>
                 </a>
               </li>
             ))}

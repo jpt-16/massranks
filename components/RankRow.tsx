@@ -48,7 +48,7 @@ export function RankRow({
       className={`row row--${size}`}
       style={{ "--school": school?.color ?? "var(--hairline)" } as React.CSSProperties}
     >
-      <span className="row__num" aria-label={`Rank ${rank}`}>{rank}</span>
+      <span className="row__num"><span className="sr-only">Rank </span>{rank}</span>
       <SchoolBadge school={school} size={size === "sm" ? 40 : 48} />
       <div className="row__who">
         <Link href={`/players/${player.id}`} className="row__name">

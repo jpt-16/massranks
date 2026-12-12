@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { NavLinks } from "./NavLinks";
 import { getSite } from "@/lib/data";
 
 export function SiteHeader() {
@@ -7,15 +8,12 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="wrap site-header__bar">
-        <Link href="/" className="brand" aria-label={`${site.name} home`}>
-          <Logo size={40} />
+        <Link href="/" className="brand">
+          <Logo size={40} decorative />
           <span className="brand__name">{site.name}</span>
         </Link>
         <nav aria-label="Main">
-          <ul className="nav">
-            <li><Link href="/">Rankings</Link></li>
-            <li><Link href="/players">Players</Link></li>
-          </ul>
+          <NavLinks />
         </nav>
       </div>
     </header>

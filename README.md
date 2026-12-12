@@ -33,6 +33,9 @@ The home page has a "By class" section driven by `classes` in `data/site.json`. 
 
 `npm run check` validates every file (also runs before each build, so a typo fails the deploy instead of breaking the site).
 
+## Accessibility
+Built to WCAG 2.2 AA: skip link, labeled landmarks, current-page marker in the nav, visible keyboard focus, 44px tap targets, text that reflows at 320px and resizes to 200%, reduced-motion and high-contrast support, and descriptive link names ("Hudl profile for Brady Scott"). School logos are decorative because the school name is always written next to them. When adding highlights, give each a descriptive `title` (e.g. "Senior season") since screen readers read it. YouTube thumbnails and Hudl cards are keyboard-operable.
+
 ## Develop
 ```
 npm install
